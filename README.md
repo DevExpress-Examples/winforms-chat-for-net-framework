@@ -7,12 +7,12 @@
 
 # WinForms Chat for .NET Framework
 
-This example extends the DevExpress WinForms Chat Client App demo. It creates a Copilot-inspired, AI-powered chat interface without using `BlazorWebView`. The example uses 'native' DevExpress UI controls (such as our WinForms `GridControl`, `MemoEdit`, and `HtmlContentControl`). The app targets .NET Framework 4.6.2 or later and integrates with the Azure OpenAI service to support conversational engagement, Markdown rendering, and structured message display within a fully native WinForms environment.
+This example extends the DevExpress WinForms Chat Client App demo. It creates a Copilot-inspired, AI-powered chat interface without using `BlazorWebView`. The example uses 'native' DevExpress UI controls (such as our WinForms `GridControl`, `MemoEdit`, and `HtmlContentControl`). The app targets **.NET Framework** and integrates with the Azure OpenAI service to support conversational engagement, Markdown rendering, and structured message display within a fully native WinForms environment.
 
 ![WinForms Chat App for .NET Framework, DevExpress](winforms-chat-app-devexpress.png)
 
 > [!TIP]
-> You can migrate this example to .NET 8 or later. Review the following help topic for instructions: [Migrate DevExpress-powered .NET Framework Apps to the Latest .NET Version](https://docs.devexpress.com/WindowsForms/405091/net-net-core-support/migrate-net-framework-app-to-net).
+> You can migrate this example to **.NET**. Review the following help topic for instructions: [Migrate DevExpress-powered .NET Framework Apps to the Latest .NET Version](https://docs.devexpress.com/WindowsForms/405091/net-net-core-support/migrate-net-framework-app-to-net).
 
 ## Controls and Technologies Used
 
@@ -22,11 +22,6 @@ This example extends the DevExpress WinForms Chat Client App demo. It creates a 
     * `MemoEdit` - Captures user input
 * **[DevExpress AI-powered Extensions](https://www.devexpress.com/products/ai-powered-extensions)**
 * **HTML & CSS Styling**: [DevExpress HTML & CSS Support](https://www.devexpress.com/winforms/html-css)
-
-## Prerequisites
-
-* Visual Studio 2022 or later
-* .NET Framework 4.6.2 or later
 
 ## Solution Structure
 
