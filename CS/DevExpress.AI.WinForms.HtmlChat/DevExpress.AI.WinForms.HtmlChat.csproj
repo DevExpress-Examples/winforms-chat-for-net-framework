@@ -114,6 +114,9 @@
     <PackageReference Include="Microsoft.Extensions.AI">
       <Version>9.7.1</Version>
     </PackageReference>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions">
+      <Version>10.0.16</Version>
+    </PackageReference>
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="Resources\Svg\Reset.svg" />
